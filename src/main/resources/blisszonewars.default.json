@@ -1,0 +1,326 @@
+{
+  "gameSettings": {
+    "minPlayers": 2,
+    "countdownSeconds": 10,
+    "startCommand": "bliss reroll %player% 2",
+    "bannedGemKeywords": [
+      "gold",
+      "golden"
+    ],
+    "zoneSettings": {
+      "initialDiameter": 300.0,
+      "finalDiameter": 10.0,
+      "damagePerBlock": 1.5,
+      "damageBuffer": 5.0,
+      "shape": "circle",
+      "outsideWarning": true,
+      "border": {
+        "style": "wall",
+        "color": "#FFD400",
+        "opacity": 0.35,
+        "showNextZone": true,
+        "nextZoneColor": "#FFFFFF",
+        "nextZoneOpacity": 0.15,
+        "bottomOffset": -32.0,
+        "height": 128.0,
+        "updateTicks": 10
+      },
+      "phases": [
+        {
+          "waitSeconds": 45,
+          "shrinkSeconds": 30,
+          "targetDiameter": 180.0
+        },
+        {
+          "waitSeconds": 30,
+          "shrinkSeconds": 25,
+          "targetDiameter": 90.0
+        },
+        {
+          "waitSeconds": 25,
+          "shrinkSeconds": 20,
+          "targetDiameter": 35.0
+        },
+        {
+          "waitSeconds": 15,
+          "shrinkSeconds": 20,
+          "targetDiameter": 10.0
+        }
+      ]
+    },
+    "deathSound": "minecraft:entity.wither.spawn",
+    "deathSoundPitch": 1.4
+  },
+  "chestLoot": {
+    "minItemsPerChest": 8,
+    "maxItemsPerChest": 17,
+    "maxTotalMythicsPerMatch": 8,
+    "rarityWeights": {
+      "common": 72,
+      "rare": 28
+    },
+    "common": [
+      {
+        "item": "minecraft:cobweb",
+        "minCount": 8,
+        "maxCount": 16
+      },
+      {
+        "item": "minecraft:water_bucket",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "item": "minecraft:iron_sword",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:sharpness": 2
+        }
+      },
+      {
+        "item": "minecraft:iron_helmet",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 2
+        }
+      },
+      {
+        "item": "minecraft:iron_chestplate",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 2
+        }
+      },
+      {
+        "item": "minecraft:iron_leggings",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 2
+        }
+      },
+      {
+        "item": "minecraft:iron_boots",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 2
+        }
+      },
+      {
+        "item": "minecraft:bow",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:power": 2
+        }
+      },
+      {
+        "item": "minecraft:arrow",
+        "minCount": 16,
+        "maxCount": 32
+      },
+      {
+        "item": "minecraft:cobblestone",
+        "minCount": 32,
+        "maxCount": 64
+      },
+      {
+        "item": "minecraft:oak_planks",
+        "minCount": 32,
+        "maxCount": 64
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "minCount": 8,
+        "maxCount": 16
+      },
+      {
+        "item": "minecraft:shield",
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:diamond_sword",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:sharpness": 3
+        }
+      },
+      {
+        "item": "minecraft:diamond_axe",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:sharpness": 3
+        }
+      },
+      {
+        "item": "minecraft:diamond_helmet",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3
+        }
+      },
+      {
+        "item": "minecraft:diamond_chestplate",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3
+        }
+      },
+      {
+        "item": "minecraft:diamond_leggings",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3
+        }
+      },
+      {
+        "item": "minecraft:diamond_boots",
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3,
+          "minecraft:feather_falling": 3
+        }
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "item": "minecraft:wind_charge",
+        "minCount": 8,
+        "maxCount": 16
+      },
+      {
+        "item": "minecraft:obsidian",
+        "minCount": 16,
+        "maxCount": 32
+      },
+      {
+        "item": "blissgems:gem_trader",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "item": "minecraft:potion",
+        "minCount": 1,
+        "maxCount": 1,
+        "potion": "minecraft:long_strength"
+      },
+      {
+        "item": "minecraft:potion",
+        "minCount": 1,
+        "maxCount": 1,
+        "potion": "minecraft:long_swiftness"
+      },
+      {
+        "item": "minecraft:potion",
+        "minCount": 1,
+        "maxCount": 1,
+        "potion": "minecraft:long_fire_resistance"
+      },
+      {
+        "item": "minecraft:nether_star",
+        "minCount": 1,
+        "maxCount": 4
+      }
+    ],
+    "mythic": [
+      {
+        "customName": "§d§lPrismatic Edge",
+        "item": "blissgems:prismatic_edge",
+        "giveCommand": "execute as %player% run function gems:giveprismatic",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "customName": "§6§lMega Mace",
+        "item": "minecraft:mace",
+        "giveCommand": "execute as %player% run function gems:givemegamace",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "customName": "§e§lAuratus Gem",
+        "item": "blissgems:auratus_gem_t2",
+        "giveCommand": "execute as %player% run function gems:giveauratus",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "customName": "§4§lHeretic Gem",
+        "item": "blissgems:heretic_gem_t2",
+        "giveCommand": "execute as %player% run function gems:giveheretic",
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "customName": "§5§lMythic Helmet",
+        "item": "minecraft:netherite_helmet",
+        "maxDamage": 814,
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3,
+          "minecraft:unbreaking": 3,
+          "minecraft:respiration": 3,
+          "minecraft:aqua_affinity": 1
+        }
+      },
+      {
+        "customName": "§5§lMythic Chestplate",
+        "item": "minecraft:netherite_chestplate",
+        "maxDamage": 1184,
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3,
+          "minecraft:unbreaking": 3
+        }
+      },
+      {
+        "customName": "§5§lMythic Leggings",
+        "item": "minecraft:netherite_leggings",
+        "maxDamage": 1110,
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3,
+          "minecraft:unbreaking": 3,
+          "minecraft:swift_sneak": 3
+        }
+      },
+      {
+        "customName": "§5§lMythic Boots",
+        "item": "minecraft:netherite_boots",
+        "maxDamage": 962,
+        "minCount": 1,
+        "maxCount": 1,
+        "enchantments": {
+          "minecraft:protection": 3,
+          "minecraft:unbreaking": 3,
+          "minecraft:feather_falling": 4,
+          "minecraft:depth_strider": 3
+        }
+      }
+    ]
+  }
+}

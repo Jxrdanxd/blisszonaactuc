@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "blisszonewars",
+  "version": "${version}",
+  "name": "BlissZoneWars",
+  "description": "Minijuego Zone Wars para BlissGems (solo servidor).",
+  "environment": "server",
+  "entrypoints": { "main": ["dev.rubka.blisszonewars.BlissZoneWars"] },
+  "mixins": ["blisszonewars.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "blissgems": "*"
+  }
+}

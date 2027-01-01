@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.rubka.blisszonewars.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DisplayEntityAccessor",
+    "LevelMixin",
+    "ServerWorldMixin",
+    "TextDisplayEntityAccessor"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
